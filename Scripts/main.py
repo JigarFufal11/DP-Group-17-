@@ -1,4 +1,4 @@
-# scripts/main.py
+# scripts/main.py 
 from pathlib import Path
 from gpiozero import Device
 from gpiozero.pins.pigpio import PiGPIOFactory
